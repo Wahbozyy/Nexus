@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Academy | Inspiring Excellence, Shaping Leaders</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Smooth Page Loader -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-content">
+            <span class="loader-logo"><i class="fa-solid fa-graduation-cap"></i> Nexus</span>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <a href="#home" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <span class="logo-text">Nexus<span>Academy</span></span>
+                </a>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link active">Beranda</a></li>
+                    <li><a href="#about" class="nav-link">Tentang</a></li>
+                    <li><a href="#programs" class="nav-link">Program</a></li>
+                    <li><a href="#facilities" class="nav-link">Fasilitas</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="#admissions" class="btn btn-sm btn-primary">Pendaftaran SPMB</a>
+                    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section (Centered & Dynamic) -->
+        <section id="home" class="hero hero-center">
+            <div class="hero-bg" id="hero-img"></div>
+            <div class="hero-overlay-center"></div>
+            
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+
+            <div class="container hero-container">
+                <div class="hero-content-center">
+                    
+                    <h1 class="hero-title reveal delay-1">
+                        Membentuk Generasi Cerdas<br>
+                        <span class="text-gradient">Berkarakter Global</span>
+                    </h1>
+                    
+                    <p class="hero-desc reveal delay-2">
+                        Menghadirkan kurikulum komprehensif, teknologi pembelajaran modern, dan pembinaan kepemimpinan unggul untuk mencetak lulusan berdaya saing internasional.
+                    </p>
+                    
+                    <div class="hero-buttons reveal delay-3">
+                        <a href="#admissions" class="btn btn-primary btn-large">
+                            Daftar Sekarang <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#about" class="btn btn-glass btn-large">
+                            <i class="fa-solid fa-circle-play"></i> Jelajahi Kampus
+                        </a>
+                    </div>
+
+                    <!-- Trust Bar -->
+                    <div class="hero-trust-bar reveal delay-4">
+                        <div class="trust-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Terakreditasi A (Unggul)</span>
+                        </div>
+                        <div class="trust-dot">•</div>
+                        <div class="trust-item">
+                            <i class="fa-solid fa-globe"></i>
+                            <span>Kurikulum Berstandar Cambridge</span>
+                        </div>
+                        <div class="trust-dot">•</div>
+                        <div class="trust-item">
+                            <i class="fa-solid fa-award"></i>
+                            <span>Top 10 Institusi Nasional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#stats" class="hero-scroll-indicator" aria-label="Scroll down">
+                <span>Eksplorasi</span>
+                <i class="fa-solid fa-arrow-down-long"></i>
+            </a>
+        </section>
+
+        <!-- Stats Bar -->
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <div class="stats-wrapper">
+                    <div class="stat-box reveal">
+                        <div class="stat-number"><span class="counter" data-target="2500">0</span><span class="plus">+</span></div>
+                        <p class="stat-label">Siswa Berprestasi</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box reveal delay-1">
+                        <div class="stat-number"><span class="counter" data-target="150">0</span><span class="plus">+</span></div>
+                        <p class="stat-label">Pendidik Bersertifikasi</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box reveal delay-2">
+                        <div class="stat-number"><span class="counter" data-target="98">0</span><span class="plus">%</span></div>
+                        <p class="stat-label">Diterima di Kampus Impian</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box reveal delay-3">
+                        <div class="stat-number"><span class="counter" data-target="30">0</span><span class="plus">+</span></div>
+                        <p class="stat-label">Laboratorium & Studio</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-visual reveal">
+                        <div class="image-stack">
+                            <img id="about-img" alt="Suasana Belajar Mahasiswa dan Siswa" class="main-img" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80">
+                            <div class="glass-card-badge">
+                                <span class="badge-num">25+</span>
+                                <span class="badge-text">Tahun Rekam Jejak Prestasi Akademik</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text-wrapper reveal delay-1">
+                        <span class="section-tag">Tentang Kami</span>
+                        <h2 class="section-heading">Menciptakan Ekosistem Belajar yang Menumbuhkan Inovasi</h2>
+                        <p class="lead-paragraph">
+                            Sejak didirikan pada tahun 1999, Nexus Academy berdedikasi membangun fondasi keilmuan yang kokoh dan kepekaan sosial bagi generasi penerus.
+                        </p>
+                        <p class="body-paragraph">
+                            Kami percaya setiap peserta didik memiliki keunikan potensi. Pendekatan <em>student-centered learning</em> kami memastikan keterampilan <em>critical thinking</em>, kolaborasi lintas disiplin, dan penguasaan teknologi digital terasah sejak dini.
+                        </p>
+                        
+                        <div class="value-checklist">
+                            <div class="check-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <h4>Akreditasi Internasional & Nasional A</h4>
+                                    <p>Kurikulum adaptif berbasis standar global dan kearifan lokal.</p>
+                                </div>
+                            </div>
+                            <div class="check-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <h4>Fasilitas Berteknologi Terkini</h4>
+                                    <p>Dukungan laboratorium riset, makerspace, dan smart classrooms.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="#admissions" class="btn btn-outline">Pelajari Visi & Misi Kami</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic Programs -->
+        <section id="programs" class="programs-section">
+            <div class="container">
+                <div class="section-header-center reveal">
+                    <span class="section-tag">Jenjang Studi</span>
+                    <h2 class="section-heading">Kurikulum Terarah untuk Setiap Jenjang</h2>
+                    <p class="section-desc">Pilihan program pendidikan komprehensif dari usia dini hingga persiapan matang menuju perguruan tinggi global.</p>
+                </div>
+
+                <div class="programs-grid">
+                    <!-- Early Childhood -->
+                    <div class="program-card reveal">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=600&q=80" alt="Early Childhood">
+                            <span class="card-tag-floating">3 - 6 Tahun</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="program-icon"><i class="fa-solid fa-shapes"></i></div>
+                            <h3 class="program-title">Early Childhood</h3>
+                            <p class="program-desc">Stimulasi sensorik motorik, pembentukan karakter, dan metode bermain aktif bilingual.</p>
+                            <ul class="program-points">
+                                <li><i class="fa-solid fa-check"></i> Play-based Inquiry</li>
+                                <li><i class="fa-solid fa-check"></i> Nature & Social Discovery</li>
+                            </ul>
+                            <a href="#admissions" class="card-action">Detail Kurikulum <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Primary School -->
+                    <div class="program-card reveal delay-1">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" alt="Primary School">
+                            <span class="card-tag-floating">7 - 12 Tahun</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="program-icon"><i class="fa-solid fa-book-bookmark"></i></div>
+                            <h3 class="program-title">Primary School</h3>
+                            <p class="program-desc">Fondasi literasi, sains eksperimental, matematika kontekstual, dan penanaman budi pekerti.</p>
+                            <ul class="program-points">
+                                <li><i class="fa-solid fa-check"></i> STEM Laboratory Sessions</li>
+                                <li><i class="fa-solid fa-check"></i> Computational Thinking</li>
+                            </ul>
+                            <a href="#admissions" class="card-action">Detail Kurikulum <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Junior High -->
+                    <div class="program-card reveal delay-2">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=600&q=80" alt="Junior High School">
+                            <span class="card-tag-floating">13 - 15 Tahun</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="program-icon"><i class="fa-solid fa-atom"></i></div>
+                            <h3 class="program-title">Junior High School</h3>
+                            <p class="program-desc">Penguatan riset mandiri, logika komputasi, dan eksplorasi minat bakat kepemimpinan.</p>
+                            <ul class="program-points">
+                                <li><i class="fa-solid fa-check"></i> Robotics & Design Thinking</li>
+                                <li><i class="fa-solid fa-check"></i> Youth Leadership Camp</li>
+                            </ul>
+                            <a href="#admissions" class="card-action">Detail Kurikulum <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Senior High -->
+                    <div class="program-card highlight-card reveal delay-3">
+                        <div class="card-thumb">
+                            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" alt="Senior High School">
+                            <span class="card-tag-floating premium-tag">Persiapan Kampus</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="program-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <h3 class="program-title">Senior High School</h3>
+                            <p class="program-desc">Kurikulum lanjutan peminatan sains dan bisnis dengan jalur matrikulasi universitas global.</p>
+                            <ul class="program-points">
+                                <li><i class="fa-solid fa-check"></i> Advanced Placement & IB Track</li>
+                                <li><i class="fa-solid fa-check"></i> Global Campus Pathway</li>
+                            </ul>
+                            <a href="#admissions" class="card-action">Detail Kurikulum <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facilities Section -->
+        <section id="facilities" class="facilities-section">
+            <div class="container">
+                <div class="section-header-split reveal">
+                    <div>
+                        <span class="section-tag">Sarana & Prasarana</span>
+                        <h2 class="section-heading">Infrastruktur Modern Pendukung Kreativitas</h2>
+                    </div>
+                    <p class="section-desc">Ruang fisik yang dirancang ergonomis demi kenyamanan, keselamatan, dan fokus belajar siswa setiap hari.</p>
+                </div>
+
+                <div class="facilities-layout">
+                    <div class="facility-featured reveal" id="facility-main">
+                        <div class="facility-info">
+                            <span class="facility-category">Koleksi & Ruang Diskusi</span>
+                            <h3>Perpustakaan Sentral & Digital Media Hub</h3>
+                            <p>Akses ke jutaan jurnal elektronik internasional dan kubikel diskusi interaktif.</p>
+                        </div>
+                    </div>
+
+                    <div class="facility-subgrid">
+                        <div class="facility-card reveal delay-1" style="background-image: linear-gradient(180deg, rgba(11,25,44,0.1) 0%, rgba(11,25,44,0.85) 100%), url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80')">
+                            <div class="facility-card-info">
+                                <h4>Laboratorium Bioteknologi</h4>
+                                <span>Peralatan presisi & standar riset</span>
+                            </div>
+                        </div>
+                        <div class="facility-card reveal delay-2" style="background-image: linear-gradient(180deg, rgba(11,25,44,0.1) 0%, rgba(11,25,44,0.85) 100%), url('https://images.unsplash.com/photo-1542841791-1925b02a2bf8?auto=format&fit=crop&w=800&q=80')">
+                            <div class="facility-card-info">
+                                <h4>Auditorium Seni Pertunjukan</h4>
+                                <span>Kapasitas 800 kursi akustik profesional</span>
+                            </div>
+                        </div>
+                        <div class="facility-card reveal delay-3" style="background-image: linear-gradient(180deg, rgba(11,25,44,0.1) 0%, rgba(11,25,44,0.85) 100%), url('https://images.unsplash.com/photo-1460518451285-8f6452296d11?auto=format&fit=crop&w=800&q=80')">
+                            <div class="facility-card-info">
+                                <h4>Gelanggang Olahraga Multi-Fungsi</h4>
+                                <span>Lapangan indoor standar FIBA</span>
+                            </div>
+                        </div>
+                        <div class="facility-card reveal delay-4" style="background-image: linear-gradient(180deg, rgba(11,25,44,0.1) 0%, rgba(11,25,44,0.85) 100%), url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80')">
+                            <div class="facility-card-info">
+                                <h4>Smart Interactive Classroom</h4>
+                                <span>Papan sentuh interaktif & zonasi IoT</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="faq-wrapper">
+                    <div class="faq-header reveal">
+                        <span class="section-tag">Pertanyaan Umum</span>
+                        <h2 class="section-heading">Informasi Seputar Registrasi & Akademik</h2>
+                        <p class="body-paragraph">Masih memiliki pertanyaan? Temukan jawaban atas hal yang paling sering ditanyakan oleh calon wali murid.</p>
+                        <a href="https://wa.me/628123456789" class="btn btn-outline btn-sm"><i class="fa-brands fa-whatsapp"></i> Hubungi Tim SPMB</a>
+                    </div>
+
+                    <div class="faq-accordion reveal delay-1">
+                        <div class="faq-item active">
+                            <button class="faq-question">
+                                <span>Bagaimana proses seleksi masuk di Nexus Academy?</span>
+                                <i class="fa-solid fa-plus faq-toggle-icon"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Proses seleksi meliputi tes diagnostik kesiapan akademik, observasi interaksi sosial, serta wawancara komprehensif bersama orang tua dan calon peserta didik.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Apakah tersedia program beasiswa prestasi?</span>
+                                <i class="fa-solid fa-plus faq-toggle-icon"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Ya, kami menyediakan Beasiswa Prestasi Akademik dan Non-Akademik (Sains, Olahraga, & Seni) berupa potongan biaya pendidikan hingga 100% untuk siswa terpilih.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Bahasa apa yang digunakan dalam kegiatan belajar mengajar?</span>
+                                <i class="fa-solid fa-plus faq-toggle-icon"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Kami menerapkan sistem <em>Dual-Language Immersion</em> (Bahasa Indonesia & Bahasa Inggris) untuk mata pelajaran Sains, Matematika, dan Teknologi Informasi.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Apakah sekolah melayani pendampingan pendaftaran universitas luar negeri?</span>
+                                <i class="fa-solid fa-plus faq-toggle-icon"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Tentu. Nexus University Guidance Center (UGC) memberikan konseling personal terstruktur terkait persiapan berkas, esai beasiswa, dan portofolio kampus global.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section id="testimonials" class="testimonial-section">
+            <div class="container">
+                <div class="section-header-center reveal">
+                    <span class="section-tag">Kisah Inspiratif</span>
+                    <h2 class="section-heading">Kata Mereka Tentang Nexus Academy</h2>
+                </div>
+
+                <div class="testimonial-carousel-container reveal delay-1">
+                    <div class="testimonial-track" id="testimonialTrack">
+                        <div class="testi-card active">
+                            <div class="testi-stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <blockquote class="testi-quote">
+                                "Nexus Academy bukan hanya fokus pada capaian nilai ujian, tapi konsisten membangun rasa empati dan integritas kepemimpinan anak kami. Suasana belajarnya sangat suportif."
+                            </blockquote>
+                            <div class="testi-author-meta">
+                                <div class="author-avatar" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80')"></div>
+                                <div>
+                                    <h4 class="author-name">Sarah Wijaya, M.Sc.</h4>
+                                    <p class="author-title">Orang Tua Murid Senior High</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testi-card">
+                            <div class="testi-stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <blockquote class="testi-quote">
+                                "Laboratorium riset dan bimbingan guru di Nexus membukakan jalan bagi saya menembus kompetisi sains internasional. Di sini potensi setiap siswa dirawat sungguh-sungguh."
+                            </blockquote>
+                            <div class="testi-author-meta">
+                                <div class="author-avatar" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80')"></div>
+                                <div>
+                                    <h4 class="author-name">Andi Pratama</h4>
+                                    <p class="author-title">Alumni • Mahasiswa Computer Science</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testi-card">
+                            <div class="testi-stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <blockquote class="testi-quote">
+                                "Model belajar kolaboratif berbasis proyek melatih anak saya berpikir kritis dan solutif. Komunikasi pihak sekolah dengan wali murid juga sangat transparan."
+                            </blockquote>
+                            <div class="testi-author-meta">
+                                <div class="author-avatar" style="background-image: url('https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=150&q=80')"></div>
+                                <div>
+                                    <h4 class="author-name">Dian Sastrowardoyo</h4>
+                                    <p class="author-title">Orang Tua Murid Junior High</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider-nav">
+                        <button class="slider-btn" id="prevTesti" aria-label="Slide sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+                        <div class="slider-dots" id="sliderDots"></div>
+                        <button class="slider-btn" id="nextTesti" aria-label="Slide berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modern & Warm CTA Section -->
+        <section id="admissions" class="cta-section">
+            <div class="container">
+                <div class="cta-card-modern reveal">
+                    <div class="cta-circle-glow cta-glow-left"></div>
+                    <div class="cta-circle-glow cta-glow-right"></div>
+                    
+                    <div class="cta-inner-content">
+                        <div class="cta-badge">
+                            <i class="fa-solid fa-sparkles"></i> Pendaftaran Siswa & Mahasiswa Baru
+                        </div>
+                        
+                        <h2 class="cta-title">
+                            Ambil Langkah Pertama Menuju <br>
+                            <span class="text-gold-gradient">Masa Depan Gemilang</span>
+                        </h2>
+                        
+                        <p class="cta-subtitle">
+                            Konsultasikan minat dan bakat akademik putra/putri Anda bersama konselor pendidikan kami atau jadwalkan sesi kunjungan tur kampus.
+                        </p>
+                        
+                        <div class="cta-button-group">
+                            <a href="#" class="btn btn-primary btn-cta">
+                                <span>Mulai Pendaftaran Online</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <a href="#" class="btn btn-secondary-glass btn-cta">
+                                <i class="fa-solid fa-file-arrow-down"></i>
+                                <span>Unduh Prospektus 2026</span>
+                            </a>
+                        </div>
+
+                        <div class="cta-meta-notice">
+                            <i class="fa-solid fa-circle-info"></i> Beasiswa potongan biaya s/d 100% tersedia untuk jalur prestasi akademik & non-akademik.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo footer-logo">
+                        <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <span class="logo-text">Nexus<span>Academy</span></span>
+                    </a>
+                    <p class="footer-bio">
+                        Institusi pendidikan terakreditasi berdedikasi tinggi dalam membentuk cendekiawan berkarakter unggul, kritis, dan berwawasan luas.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#programs">Jenjang Pendidikan</a></li>
+                        <li><a href="#facilities">Fasilitas Kampus</a></li>
+                        <li><a href="#admissions">Beasiswa & Finansial</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Penerimaan</h4>
+                    <ul>
+                        <li><a href="#faq">Alur Registrasi</a></li>
+                        <li><a href="#">Jadwal Observasi</a></li>
+                        <li><a href="#">Biaya Pendidikan</a></li>
+                        <li><a href="#">Kalender Akademik</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Kampus Utama</h4>
+                    <ul class="contact-info-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Jl. Pendidikan Luhur No. 108, Jakarta Selatan 12345</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+62 (21) 555-0199</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>admissions@nexusacademy.sch.id</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nexus Academy. Seluruh Hak Cipta Dilindungi.</p>
+                <div class="footer-legal">
+                    <a href="#">Privasi</a>
+                    <a href="#">Syarat & Ketentuan</a>
+                    <a href="#">Aksesibilitas</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
